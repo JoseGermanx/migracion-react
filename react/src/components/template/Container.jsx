@@ -4,7 +4,7 @@ import Aside from "../sections/Aside";
 import Main from "../../components/sections/Main"
 import Footer from "../../components/Footer"
 
-import "Container.css"
+import "./Container.css"
 
 
 
